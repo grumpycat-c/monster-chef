@@ -8,7 +8,7 @@ The whole game is one file. Download `index.html` and open it in any modern brow
 
 ## Screenshots
 
-![Chopping](screenshots/chop.png)
+![Catching monsters in the forest](screenshots/forest.png)
 ![Pouring](screenshots/pour.png)
 
 ## Status
