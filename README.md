@@ -1,0 +1,16 @@
+# The Last Monster Chef
+
+A browser prototype that mixes farming, monster hunting and running a restaurant. Grow crops, gather ingredients, cook dishes and serve a town full of monster customers.
+
+## Play
+
+The whole game is one file. Download `index.html` and open it in any modern browser. No install or build step is needed.
+
+## Screenshots
+
+![Chopping](screenshots/chop.png)
+![Pouring](screenshots/pour.png)
+
+## Status
+
+This is an early prototype (version 40). Expect rough edges.
