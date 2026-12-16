@@ -4,7 +4,9 @@ A browser prototype that mixes farming, monster hunting and running a restaurant
 
 ## Play
 
-The whole game is one file. Download `index.html` and open it in any modern browser. No install or build step is needed.
+**[Play it in your browser](https://grumpycat-c.github.io/monster-chef/)**
+
+Or download `index.html` and open it in any modern browser. No install or build step is needed.
 
 ## Screenshots
 
